@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "844663259797",
+    "project_id": "testweatherapp-4b054",
+    "storage_bucket": "testweatherapp-4b054.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:844663259797:android:3100352cdf1631bbea519c",
+        "android_client_info": {
+          "package_name": "com.alex.testwetherapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "844663259797-k8e84jcvt7d66itf0c3cf0fsok0vnkvj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.alex.testwetherapp",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "844663259797-hvlqochick8gglkjlm79m06f00k8nevu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBADIjpgkZjdBAmjkH2xC86r4rHOwBVhxk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "844663259797-hvlqochick8gglkjlm79m06f00k8nevu.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "844663259797-t30lk7mage9fh5rval044otn5vtncvb8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.alex.testwetherapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

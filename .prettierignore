@@ -1,0 +1,14 @@
+node_modules/
+.expo/
+dist/
+build/
+android/
+ios/
+*.log
+*.lock
+package-lock.json
+yarn.lock
+.env
+.env.local
+.env.production
+.env.development
